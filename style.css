@@ -1,0 +1,129 @@
+:root {
+  --bg: #f7f4ee;
+  --surface: #ffffff;
+  --text: #2f2a24;
+  --muted: #6b6156;
+  --accent: #4c6b53;
+  --accent-light: #e7efe9;
+  --border: #e4ddd2;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.75;
+}
+
+.site-header {
+  background: linear-gradient(135deg, #3c5842, #5a7d62);
+  color: #ffffff;
+  padding: 2.5rem 1.25rem;
+  text-align: center;
+}
+
+.header-inner {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.site-title {
+  font-size: 2rem;
+  letter-spacing: 0.06em;
+  margin-bottom: 0.4rem;
+}
+
+.tagline {
+  font-size: 0.95rem;
+  opacity: 0.92;
+  margin-bottom: 1.25rem;
+}
+
+.site-nav {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.site-nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.14);
+  transition: background-color 0.2s ease;
+}
+
+.site-nav a:hover {
+  background-color: rgba(255, 255, 255, 0.28);
+}
+
+.container {
+  max-width: 860px;
+  margin: 2rem auto;
+  padding: 0 1.25rem;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.75rem;
+  box-shadow: 0 4px 12px rgba(47, 42, 36, 0.05);
+}
+
+.card h2 {
+  font-size: 1.3rem;
+  color: var(--accent);
+  border-bottom: 2px solid var(--accent-light);
+  padding-bottom: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.card p + p {
+  margin-top: 0.6rem;
+}
+
+.hours {
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.menu-item {
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.menu-item h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.25rem;
+}
+
+.menu-item .price {
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 0.4rem;
+}
+
+.menu-item p:last-child {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
